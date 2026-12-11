@@ -22,7 +22,7 @@
 }
 .sidebar_menu{
     position:fixed ;
-    /* left: -300px; */
+     left: -300px; 
     height: 100vh;
     width: 300px;
     background-color: rgba(255, 255, 255, 0.1);
@@ -39,7 +39,7 @@
 
 .sidebar_menu .logo a{
     position: absolute;
-    left: 50px;
+    left: 80px;
     color: white;
     text-decoration: none;
     font-size: 20px;
@@ -52,7 +52,7 @@
     line-height: 60px;
     position: absolute;
     left: 270px;
-    /* opacity: 0; */
+     opacity: 0; 
 
 }
 
@@ -102,11 +102,11 @@
 
 }
 .btn_one i:hover{
-    font-size:50px;
+    font-size:32px;
     cursor: progress;
 }
 .btn_two i:hover{
-    font-size:40px;
+    font-size:32px;
     cursor: pointer;
 }
 .sidebar_menu .social_media i:hover{
@@ -114,6 +114,14 @@
     font-size: 21px;
 
 
-    
+}
 
+#check:checked ~ .sidebar_menu{
+    left: 0px;
+}
+#check:checked ~ .sidebar_menu .btn_two i{
+    opacity: 1;
+}
+#check:checked ~ .btn_one i{
+    opacity: 0;
 }
